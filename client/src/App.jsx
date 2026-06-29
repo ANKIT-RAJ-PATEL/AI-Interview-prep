@@ -11,7 +11,7 @@ import InterviewHistory from './pages/InterviewHistory'
 import Pricing from './pages/Pricing'
 import InterviewReport from './pages/interviewReport'
 
-export const ServerUrl  = "http://localhost:5000";
+export const ServerUrl  = import.meta.env.VITE_SERVER_URL;
 
 function App() {
 
